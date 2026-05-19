@@ -1,0 +1,6 @@
+.env
+__pycache__/
+qdrant_storage/
+data/pdfs/
+*.pyc
+venv/
